@@ -1,5 +1,3 @@
-/* Styles pour l'application de blog */
-
 /* Transitions douces pour les changements de thème */
 body, 
 .card, 
@@ -37,13 +35,11 @@ body,
   cursor: pointer;
 }
 
-/* Curseur personnalisé pour les éléments cliquables */
 .post-list .card,
 .badge[onClick] {
   cursor: pointer;
 }
 
-/* Styles pour les vignettes de posts */
 .card-title {
   font-weight: 600;
   margin-bottom: 0.75rem;
@@ -54,4 +50,12 @@ body,
   opacity: 0.8;
 }
 
-/* TODO: Exercice 3 - Ajouter des styles spécifiques au mode sombre */
+/* Style pour le mode sombre - bootstrap gère déjà via data-bs-theme */
+[data-bs-theme="dark"] .card:hover {
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.05);
+}
+
+[data-bs-theme="dark"] .border-bottom,
+[data-bs-theme="dark"] .border-top {
+  border-color: #495057 !important;
+}
